@@ -1,21 +1,24 @@
 ---
 layout: single
 author_profile: true
-title: "Katherine Fuller's Awesome Professional Website"
+title: "Katherine Fuller's Project Website"
 excerpt: "Electrical Engineering @ University of Michigan · Embedded systems, PCBs & sensor hardware"
 ---
 
 I'm an Electrical Engineering student at the **University of Michigan** (B.S.E., expected December 2027, GPA 3.74). 
 
-**From functional to well-engineered.**
+**Precise, Professional, & Proactive**
 
-I've designed and hand-soldered PCBs that flew to the stratosphere, I'm building a high-voltage energy meter for a Formula SAE car, and I test control models on real robotic prostheses.
+I've designed and hand-soldered PCBs that flew to the stratosphere, I'm building a high-voltage energy meter for a Formula SAE car, and I test control models on robotic prostheses.
 
-I'm looking for **summer 2027 internships** in embedded systems, hardware or electronics manufacturing.
+I'm looking for **summer 2027 internships** in embedded systems, hardware, or electronics manufacturing.
 
 [📄 Resume](/Fuller_Dec26.pdf){: .btn .btn--primary} [LinkedIn](https://linkedin.com/in/kefuller0){: .btn .btn--inverse} [Email me](mailto:kefuller@umich.edu){: .btn .btn--inverse}
 
-**At a glance:** 2 custom PCBs designed, hand-soldered and flown at –40 °F · 600 V / 80 kW FSAE energy meter in design · 150-trial gait dataset analyzed · TA for 200+ students
+**Deliverables Delivered:** 2 custom PCBs designed, hand-soldered and flown at –40 °F · 600 V / 80 kW FSAE energy meter in design · 150-trial gait dataset analyzed · TA for 200+ students
+{: .notice--info}
+
+**Deliverables Arriving:** FSAE energy meter MCU input subsystem (GLV power, signal conditioning, CAN) · Prosthesis torque model running on a physical robotic leg · Bus tracking device for MaizeBus
 {: .notice--info}
 
 ---
