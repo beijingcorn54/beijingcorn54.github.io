@@ -1,7 +1,7 @@
 ---
 layout: single
 author_profile: true
-title: "Hi, I'm Katherine 👋"
+title: "Katherine Fuller's Awesome Professional Website"
 excerpt: "Electrical Engineering @ University of Michigan · Embedded systems, PCBs & sensor hardware"
 ---
 
