@@ -13,7 +13,7 @@ I've designed and hand-soldered PCBs that flew to the stratosphere, I'm building
 
 I'm looking for **summer 2027 internships** in embedded systems, hardware or electronics manufacturing.
 
-[📄 Resume](/Fuller_Nov26.pdf){: .btn .btn--primary} [LinkedIn](https://linkedin.com/in/kefuller0){: .btn .btn--inverse} [Email me](mailto:kefuller@umich.edu){: .btn .btn--inverse}
+[📄 Resume](/Fuller_Dec26.pdf){: .btn .btn--primary} [LinkedIn](https://linkedin.com/in/kefuller0){: .btn .btn--inverse} [Email me](mailto:kefuller@umich.edu){: .btn .btn--inverse}
 
 **At a glance:** 2 custom PCBs designed, hand-soldered and flown at –40 °F · 600 V / 80 kW FSAE energy meter in design · 150-trial gait dataset analyzed · TA for 200+ students
 {: .notice--info}
@@ -22,7 +22,7 @@ I'm looking for **summer 2027 internships** in embedded systems, hardware or ele
 
 ## Projects
 
-### 🎈 Stratospheric Monitoring Device
+### Stratospheric Monitoring Device
 *Electrical Lead · ENGR 100 design team · Jan – May 2025*
 
 A sensing payload that monitored local cloud formation from a high-altitude weather balloon, built with a 4-person team spanning electrical, mechanical and software.
@@ -31,7 +31,7 @@ A sensing payload that monitored local cloud formation from a high-altitude weat
 - **Hand-soldered both boards myself**, a mix of 1206 SMD passives and through-hole headers. I tack-soldered passives to prevent tombstoning, managed heat on the regulators' copper-pour tabs to avoid cold joints, inspected every fillet, and continuity-checked each rail before powering the MCU
 - **Result:** both boards powered up on the first integrated test and logged data for the full 2+ hour flight at about **–40 °F**, through turbulence and a hard landing, with no failed joints
 
-### ⚡ Electrical Measuring Device Replica · MRacing Formula SAE
+### Electrical Measuring Device Replica · MRacing Formula SAE
 *Vehicle Software & Instrumentation team · Sept 2026 – present*
 
 At competition, a car is disqualified if it draws more than **80 kW for over 100 ms**. The official energy meter can't be bought, so our team is building a replica that lets the powertrain team check new designs against the limit before competition.
@@ -42,7 +42,7 @@ At competition, a car is disqualified if it draws more than **80 kW for over 100
 - **Own the MCU data and power inputs subsystem** (GLV power input, signal conditioning, CAN transceiver). When an updated meter manual moved temperature data onto CAN mid-design, I led the team's review of the changes and redesigned my subsystem. It passed design review with a shorter parts list
 - **Onboarding three new members** who joined from a dissolved project: I wrote an LTspice practice circuit with an answer key and give each person feedback, so they're ready for PCB layout in Altium
 
-### 🦿 Torque Model for Lower-Limb Robotic Prostheses
+### Torque Model for Lower-Limb Robotic Prostheses
 *Student Researcher · Locomotor Control Systems Laboratory (LocoLab) · Jan 2026 – present*
 
 - **Built a MATLAB pipeline** to process motion-capture and force-plate data across **150 trials** (10 subjects × 3 walking speeds × 5 inclines), reconstructing lower-limb kinematics, ground reaction forces, cadence and stride length
@@ -51,20 +51,20 @@ At competition, a car is disqualified if it draws more than **80 kW for over 100
 - **Caught my own analysis bug:** early results looked too good, so I wrote unit tests for each pipeline step, traced the error to un-updated optimization functions, and validated the corrected pipeline by reproducing a published result
 - **Now testing on a physical prosthesis**, using code generated from the lab's control codebase, and analyzing the joint stiffness results across the gait cycle
 
-### 🧮 Verilog Four-Function Calculator
+### Verilog Four-Function Calculator
 *Course project · Digital Logic Design (EECS 270) · Apr – May 2026*
 
 - Designed a sequential calculator around finite-state-machine control logic
 - Built arithmetic modules (full adder, adder/subtractor) and a binary-to-seven-segment display driver
 - Verified correctness with ModelSim testbenches
 
-### 🌪️ Wind-Induced Structural Response Modeling
+### Wind-Induced Structural Response Modeling
 *Student Researcher · ResLab · Jan – May 2025*
 
 - Contributed to a computational model predicting how large structures respond to extreme wind events like hurricanes and tornadoes
 - Trained a feedforward neural network in PyTorch that reached **98%+ accuracy** predicting continuous functions from synthetic datasets
 
-### 🚌 Bus Tracking Device · MaizeBus
+### Bus Tracking Device · MaizeBus
 *Hardware design · Nov 2026 – present*
 
 Designing a new bus-tracking device for MaizeBus, a small bus-tracker startup. *Details coming soon.*
